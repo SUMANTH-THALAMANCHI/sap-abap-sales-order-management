@@ -1,61 +1,52 @@
 # SAP ABAP Sales Order Management System
 
-Project planning and requirement analysis for a custom **Sales Order Management System (SOMS)** built with SAP ABAP.
+Custom **Sales Order Management System (SOMS)** built with SAP ABAP (ABAP Cloud style), developed during my **SAP ABAP Developer Internship (Noida)**.
 
-This repository is part of my **SAP ABAP Developer Internship (Noida)**. It starts with the Week 1 task (project planning) and will grow as development progresses.
+## Overview
 
-## Project Overview
+Sales teams need a simple way to create sales orders with proper validation and to view them in a report. SOMS provides database tables, business logic in ABAP classes, a CDS reporting view and a console demo with test cases.
 
-Sales teams often need a fast and simple way to create sales orders, check their status and view reports without going through many standard SAP screens. SOMS provides a custom ABAP application for this: order entry with validations, an ALV report with filters, and a printable order form.
+> Note: This is a self-contained mini version built on its own tables (not the standard SAP SD module), so it can run on free SAP trial systems.
 
-## Repository Contents
+## Project Structure
 
-| File | Description |
+| Path | Description |
 |------|-------------|
-| `SAP_ABAP_Project_Plan_Sales_Order_Management.docx` | Week 1 deliverable: full project plan (introduction, objectives, requirements, methodology, timeline, risk assessment, resource planning, deliverables, conclusion) |
-| `README.md` | Project overview and status |
+| `SAP_ABAP_Project_Plan_Sales_Order_Management.docx` | Week 1: full project plan |
+| `src/tables/` | Database tables: customer, material, order header, order item |
+| `src/cds/zsoms_i_order.ddls.asddls` | CDS view entity for the sales order report |
+| `src/classes/zcx_soms_error.clas.abap` | Exception class |
+| `src/classes/zcl_soms_order_service.clas.abap` | Order creation and validations |
+| `src/classes/zcl_soms_data_loader.clas.abap` | Sample data loader |
+| `src/classes/zcl_soms_demo.clas.abap` | Console demo with 5 test scenarios |
+| `docs/SETUP.md` | How to create and run the objects in ADT |
+| `docs/TEST_CASES.md` | Test cases and results |
 
-## Planned Features
+## Features
 
-- Create, change and display sales orders from a single screen
-- Input validation (customer, material, quantity)
-- ALV report with filters (customer, date range, material, status) and Excel download
-- Printable sales order form
-- Role-based authorization checks
-- Error handling and logging
+- Create sales order with multiple items (FR-01)
+- Validations: customer exists, material exists, quantity > 0, delivery date not in past, stock available, credit limit (FR-04)
+- Stock update after order creation
+- Sales order report through CDS view (FR-05)
+- Custom exception class for clean error handling (FR-08)
 
-## Methodology
+## How to Run
 
-Hybrid approach: Waterfall for overall control (planning, design, development, testing, deployment) with weekly demo-style iterations during development.
-
-## Timeline (12 weeks)
-
-| Phase | Weeks |
-|-------|-------|
-| Planning and Requirements | 1 - 2 |
-| System Design | 3 - 4 |
-| Development | 5 - 8 |
-| Testing (Unit / SIT / UAT) | 9 - 10 |
-| Deployment and Go-Live | 11 |
-| Support and Handover | 12 |
+See `docs/SETUP.md`. In short: create the objects in ADT, activate them, open `ZCL_SOMS_DEMO` and press F9.
 
 ## Project Status
 
 | Stage | Status |
 |-------|--------|
 | Project plan and requirement analysis | Completed (Week 1) |
-| Detailed design | Not started |
-| Development | Not started |
-| Testing | Not started |
-| Deployment | Not started |
+| Code (tables, logic, report, demo) | Written, testing pending |
+| Testing | Pending |
+| Fiori/RAP UI, Smartform, authorization | Planned |
 
-This README will be updated as each stage is completed.
+## Tools
 
-## Tools and Technology
-
-SAP GUI, ABAP Workbench (SE80, SE38, SE11), ABAP Development Tools (Eclipse), ALV, Smartforms, ABAP Test Cockpit (ATC), abapGit.
+SAP BTP ABAP Environment / ABAP Cloud Developer Trial, ABAP Development Tools (Eclipse), CDS, abapGit.
 
 ## Author
 
-**Thalamanchi Sumanth**
-SAP ABAP Developer Intern
+**Thalamanchi Sumanth** - SAP ABAP Developer Intern
