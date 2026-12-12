@@ -14,11 +14,15 @@ Sales teams need a simple way to create sales orders with proper validation and 
 |------|-------------|
 | `SAP_ABAP_Project_Plan_Sales_Order_Management.docx` | Week 1: full project plan |
 | `src/tables/` | Database tables: customer, material, order header, order item |
-| `src/cds/zsoms_i_order.ddls.asddls` | CDS view entity for the sales order report |
+| `src/cds/` | CDS views: `ZSOMS_I_ORDER` (order list), `ZSOMS_I_ORDERITEM` (item details), `ZSOMS_I_CUSTSALES` (customer sales summary) |
 | `src/classes/zcx_soms_error.clas.abap` | Exception class |
 | `src/classes/zcl_soms_order_service.clas.abap` | Order creation and validations |
 | `src/classes/zcl_soms_data_loader.clas.abap` | Sample data loader |
 | `src/classes/zcl_soms_demo.clas.abap` | Console demo with 5 test scenarios |
+| `src/classes/zcl_soms_report.clas.abap` | Report runner (order items, customer sales summary, low stock) |
+| `src/classic/zsoms_order_report.prog.abap` | Classic ALV report with selection screen (classic ABAP systems only) |
+| `docs/diagrams/` | ER diagram, data flow diagram, report layout |
+| `SAP_ABAP_Week2_Data_Modelling_Report_Design.docx` | Week 2: data model and report design document |
 | `docs/SETUP.md` | How to create and run the objects in ADT |
 | `docs/TEST_CASES.md` | Test cases and results |
 

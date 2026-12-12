@@ -9,13 +9,15 @@
 2. Tables: right click package > New > Other ABAP Repository Object > Dictionary > Database Table.
    Create `ZSOMS_CUSTOMER`, `ZSOMS_MATERIAL`, `ZSOMS_SO_HDR`, `ZSOMS_SO_ITEM`.
    Replace the generated source with the matching file in `src/tables/`. Activate (Ctrl+F3).
-3. CDS view: New > Data Definition, name `ZSOMS_I_ORDER`. Paste `src/cds/zsoms_i_order.ddls.asddls`. Activate.
+3. CDS views: New > Data Definition. Create `ZSOMS_I_ORDER`, `ZSOMS_I_ORDERITEM`, `ZSOMS_I_CUSTSALES` and paste the files from `src/cds/`. Activate.
 4. Classes (New > ABAP Class). Paste the source from `src/classes/` and activate in this order:
    1. `ZCX_SOMS_ERROR`
    2. `ZCL_SOMS_ORDER_SERVICE`
    3. `ZCL_SOMS_DATA_LOADER`
    4. `ZCL_SOMS_DEMO`
-5. Run: open `ZCL_SOMS_DEMO` and press **F9**. Output appears in the Console tab.
+   5. `ZCL_SOMS_REPORT` (run with F9 after the demo has created an order)
+5. Classic systems only: create program `ZSOMS_ORDER_REPORT` (SE38) from `src/classic/` (not possible in ABAP Cloud).
+6. Run: open `ZCL_SOMS_DEMO` and press **F9**. Output appears in the Console tab.
 
 ## Troubleshooting
 Copy the exact error message from the Problems / Console view and fix the object it points to.
