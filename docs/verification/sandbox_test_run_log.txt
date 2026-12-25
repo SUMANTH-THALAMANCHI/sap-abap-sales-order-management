@@ -1,0 +1,45 @@
+Executed with abaplint ABAP-to-JavaScript transpiler + SQLite (NOT an SAP system)
+Date of run: 2026-12-25
+
+
+ZCL_SOMS_INTEGRATION: running ltcl_integration->billing_end_to_end
+Orders created: 5000000001, 5000000002, 5000000003, 5000000004
+--- Billing run 1 ---
+order 5000000001  invoice 9000000001  success=X  Billed successfully
+order 5000000002  invoice 9000000002  success=X  Billed successfully
+order 5000000003  invoice 9000000003  success=X  Billed successfully
+--- Billing run 2 (same date) ---
+No orders due for billing on 2027-01-04
+--- Invoices ---
+invoice 9000000001 order 5000000001 customer 0000001001 gross 128000.00 discount 6400.00 tax 21888.00 net 143488.00
+invoice 9000000002 order 5000000002 customer 0000001003 gross 54000.00 discount 1080.00 tax 9525.60 net 62445.60
+invoice 9000000003 order 5000000003 customer 0000001003 gross 9600.00 discount 0.00 tax 1728.00 net 11328.00
+--- Order status ---
+order 5000000001 status B
+order 5000000002 status B
+order 5000000003 status B
+order 5000000004 status N
+--- Stock after orders ---
+MAT-KEYBOARD stock 90.000
+MAT-LAPTOP stock 18.000
+MAT-MONITOR stock 42.000
+ZCL_SOMS_INTEGRATION: running ltcl_integration->bad_order_does_not_stop_run
+
+--- Error isolation test ---
+order 5000000001  invoice 0000000000  success=  Gross amount cannot be negative
+order 5000000002  invoice 9000000001  success=X  Billed successfully
+ZCL_SOMS_PRICING: running ltcl_pricing->no_discount_below_tier1
+
+ZCL_SOMS_PRICING: running ltcl_pricing->tier1_exact_boundary
+
+ZCL_SOMS_PRICING: running ltcl_pricing->tier1_normal_case
+
+ZCL_SOMS_PRICING: running ltcl_pricing->just_below_tier1
+
+ZCL_SOMS_PRICING: running ltcl_pricing->tier2_exact_boundary
+
+ZCL_SOMS_PRICING: running ltcl_pricing->tier2_normal_case
+
+ZCL_SOMS_PRICING: running ltcl_pricing->zero_amount
+
+ZCL_SOMS_PRICING: running ltcl_pricing->negative_amount_raises
