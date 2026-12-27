@@ -1,0 +1,47 @@
+{
+ "p2_tier1_boundary_50000": {
+  "actual": "58000.00",
+  "expected": "57820.00",
+  "msg": "Net at 50,000"
+ },
+ "p3_tier2_boundary_100000": {
+  "actual": "2000.00",
+  "expected": "5000.00",
+  "msg": "Discount at exactly 100,000 must be 5 percent"
+ },
+ "p4_tax_after_discount": {
+  "actual": "23040.00",
+  "expected": "21888.00",
+  "msg": "Tax must be 18 percent of the discounted amount"
+ },
+ "p5_decimals_kept_54000": {
+  "actual": "9720.00",
+  "expected": "9525.60",
+  "msg": "Tax must keep 2 decimals"
+ },
+ "i1_order_due_on_run_date": {
+  "actual": "0000000000",
+  "expected": "9000000001",
+  "msg": "An order due exactly on the run date must be billed"
+ },
+ "i2_second_run_no_repeat": {
+  "actual": "2",
+  "expected": "1",
+  "msg": "Second run must only report nothing to bill"
+ },
+ "i3_bad_order_isolated": {
+  "actual": "1",
+  "expected": "2",
+  "msg": "Both orders must appear in the log"
+ },
+ "i4_invoice_numbers_unique": {
+  "actual": "2",
+  "expected": "3",
+  "msg": "Three log lines"
+ },
+ "i5_full_flow_amounts": {
+  "actual": "1",
+  "expected": "3",
+  "msg": "Three invoices"
+ }
+}

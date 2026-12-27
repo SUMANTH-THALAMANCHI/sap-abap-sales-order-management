@@ -1,0 +1,12 @@
+
+ZCL_SOMS_WEEK4: running ltcl_week4->p1_no_discount_9600
+ZCL_SOMS_WEEK4: running ltcl_week4->p2_tier1_boundary_50000
+ZCL_SOMS_WEEK4: running ltcl_week4->p3_tier2_boundary_100000
+ZCL_SOMS_WEEK4: running ltcl_week4->p4_tax_after_discount
+ZCL_SOMS_WEEK4: running ltcl_week4->p5_decimals_kept_54000
+ZCL_SOMS_WEEK4: running ltcl_week4->p6_negative_amount
+ZCL_SOMS_WEEK4: running ltcl_week4->i1_order_due_on_run_date
+ZCL_SOMS_WEEK4: running ltcl_week4->i2_second_run_no_repeat
+ZCL_SOMS_WEEK4: running ltcl_week4->i3_bad_order_isolated
+ZCL_SOMS_WEEK4: running ltcl_week4->i4_invoice_numbers_unique
+ZCL_SOMS_WEEK4: running ltcl_week4->i5_full_flow_amounts

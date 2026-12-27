@@ -1,0 +1,17 @@
+--- TRACE pricing: intermediate values ---
+gross 54000 pct 2.0 discount 1080 taxable 52920 tax 9720 net 62640
+gross 100000 pct 2.0 discount 2000 taxable 98000 tax 18000 net 116000
+gross 128000 pct 5.0 discount 6400 taxable 121600 tax 23040 net 144640
+--- TRACE billing run 1: log ---
+order 5000000001 invoice 9000000001 success=X Billed successfully
+order 0000000000 invoice 0000000000 success= Invoice for order 5000000002 could not be saved
+--- TRACE billing run 2 (same date): log ---
+order 5000000001 invoice 9000000002 success=X Billed successfully
+order 0000000000 invoice 0000000000 success= Invoice for order 5000000002 could not be saved
+--- TRACE invoice table ---
+invoice 9000000001 order 5000000001 net 144640.00
+invoice 9000000002 order 5000000001 net 144640.00
+--- TRACE order status ---
+order 5000000001 status B
+order 5000000002 status B
+order 5000000003 status N

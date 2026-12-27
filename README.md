@@ -29,8 +29,10 @@ Sales teams need a simple way to create sales orders with proper validation and 
 | `docs/verification/pricing_reference.py` | Independent Python check of the pricing rules (executed) |
 | `tests/sandbox/` | Setup to run the ABAP classes and tests with the abaplint transpiler and SQLite (not SAP) |
 | `docs/verification/sandbox_test_run_log.txt` | Log of the sandbox test run |
-| `docs/screenshots/` | Images of the real sandbox terminal output (billing flow, unit tests, mutation check). Not SAP screenshots. SAP screenshots will be added here after a run on an SAP system |
+| `docs/screenshots/` | Images of the real terminal output (billing flow, unit tests, mutation check, Python check) and a screenshot of this repository. Not SAP screenshots. SAP screenshots will be added here after a run on an SAP system |
 | `SAP_ABAP_Week3_Code_Development_Report.docx` | Week 3: code, flowcharts, pseudo-code, testing and challenges |
+| `SAP_ABAP_Week4_Debugging_Testing_Report.docx` | Week 4: 9 bugs found, debugged, fixed and tested (real staged test log) |
+| `week4/` | Week 4 material: buggy code, bug generator, 11-test suite, trace class, logs and output images |
 | `docs/diagrams/` | ER diagram, data flow diagram, report layout |
 | `SAP_ABAP_Week2_Data_Modelling_Report_Design.docx` | Week 2: data model and report design document |
 | `docs/SETUP.md` | How to create and run the objects in ADT |

@@ -1,0 +1,114 @@
+[
+ [
+  "Stage 0: original problematic code (B1-B9 present)",
+  9,
+  11,
+  [
+   "p2_tier1_boundary_50000",
+   "p3_tier2_boundary_100000",
+   "p4_tax_after_discount",
+   "p5_decimals_kept_54000",
+   "i1_order_due_on_run_date",
+   "i2_second_run_no_repeat",
+   "i3_bad_order_isolated",
+   "i4_invoice_numbers_unique",
+   "i5_full_flow_amounts"
+  ]
+ ],
+ [
+  "Stage 1: after fixing B1",
+  9,
+  11,
+  [
+   "p2_tier1_boundary_50000",
+   "p3_tier2_boundary_100000",
+   "p4_tax_after_discount",
+   "p5_decimals_kept_54000",
+   "i1_order_due_on_run_date",
+   "i2_second_run_no_repeat",
+   "i3_bad_order_isolated",
+   "i4_invoice_numbers_unique",
+   "i5_full_flow_amounts"
+  ]
+ ],
+ [
+  "Stage 2: after fixing B2",
+  6,
+  11,
+  [
+   "p5_decimals_kept_54000",
+   "i1_order_due_on_run_date",
+   "i2_second_run_no_repeat",
+   "i3_bad_order_isolated",
+   "i4_invoice_numbers_unique",
+   "i5_full_flow_amounts"
+  ]
+ ],
+ [
+  "Stage 3: after fixing B3",
+  5,
+  11,
+  [
+   "i1_order_due_on_run_date",
+   "i2_second_run_no_repeat",
+   "i3_bad_order_isolated",
+   "i4_invoice_numbers_unique",
+   "i5_full_flow_amounts"
+  ]
+ ],
+ [
+  "Stage 4: after fixing B4",
+  4,
+  11,
+  [
+   "i2_second_run_no_repeat",
+   "i3_bad_order_isolated",
+   "i4_invoice_numbers_unique",
+   "i5_full_flow_amounts"
+  ]
+ ],
+ [
+  "Stage 5: after fixing B5",
+  4,
+  11,
+  [
+   "i2_second_run_no_repeat",
+   "i3_bad_order_isolated",
+   "i4_invoice_numbers_unique",
+   "i5_full_flow_amounts"
+  ]
+ ],
+ [
+  "Stage 6: after fixing B6",
+  4,
+  11,
+  [
+   "i2_second_run_no_repeat",
+   "i3_bad_order_isolated",
+   "i4_invoice_numbers_unique",
+   "i5_full_flow_amounts"
+  ]
+ ],
+ [
+  "Stage 7: after fixing B7",
+  3,
+  11,
+  [
+   "i2_second_run_no_repeat",
+   "i4_invoice_numbers_unique",
+   "i5_full_flow_amounts"
+  ]
+ ],
+ [
+  "Stage 8: after fixing B8",
+  0,
+  11,
+  []
+ ],
+ [
+  "Stage 9: after fixing B9",
+  0,
+  11,
+  []
+ ]
+]

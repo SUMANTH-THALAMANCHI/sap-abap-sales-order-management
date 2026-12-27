@@ -1,0 +1,18 @@
+--- TRACE pricing: intermediate values ---
+gross 54000.00 pct 2.0 discount 1080.00 taxable 52920.00 tax 9525.60 net 62445.60
+gross 100000.00 pct 5.0 discount 5000.00 taxable 95000.00 tax 17100.00 net 112100.00
+gross 128000.00 pct 5.0 discount 6400.00 taxable 121600.00 tax 21888.00 net 143488.00
+--- TRACE billing run 1: log ---
+order 5000000001 invoice 9000000001 success=X Billed successfully
+order 5000000002 invoice 9000000002 success=X Billed successfully
+order 5000000003 invoice 9000000003 success=X Billed successfully
+--- TRACE billing run 2 (same date): log ---
+order 0000000000 invoice 0000000000 success=X No orders due for billing on 2027-01-05
+--- TRACE invoice table ---
+invoice 9000000001 order 5000000001 net 143488.00
+invoice 9000000002 order 5000000002 net 62445.60
+invoice 9000000003 order 5000000003 net 11328.00
+--- TRACE order status ---
+order 5000000001 status B
+order 5000000002 status B
+order 5000000003 status B

@@ -1,0 +1,32 @@
+{
+ "1": [
+  "p3_tier2_boundary_100000"
+ ],
+ "2": [
+  "p2_tier1_boundary_50000",
+  "p3_tier2_boundary_100000",
+  "p4_tax_after_discount",
+  "p5_decimals_kept_54000",
+  "i5_full_flow_amounts"
+ ],
+ "3": [
+  "p5_decimals_kept_54000",
+  "i5_full_flow_amounts"
+ ],
+ "4": [
+  "i1_order_due_on_run_date"
+ ],
+ "5": [
+  "i2_second_run_no_repeat"
+ ],
+ "6": [],
+ "7": [
+  "i3_bad_order_isolated"
+ ],
+ "8": [
+  "i2_second_run_no_repeat",
+  "i4_invoice_numbers_unique",
+  "i5_full_flow_amounts"
+ ],
+ "9": []
+}

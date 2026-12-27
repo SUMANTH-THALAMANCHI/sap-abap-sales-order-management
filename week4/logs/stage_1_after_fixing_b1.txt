@@ -1,0 +1,526 @@
+
+ZCL_SOMS_WEEK4: running ltcl_week4->p1_no_discount_9600
+ZCL_SOMS_WEEK4: running ltcl_week4->p2_tier1_boundary_50000
+ZCL_SOMS_WEEK4: running ltcl_week4->p2_tier1_boundary_50000, FAILED
+<ref *1> kernel_cx_assert [Error]
+    at cl_abap_unit_assert.assert_equals (file:///home/claude/run4/output/open-abap-core/cl_abap_unit_assert.clas.mjs:460:31)
+    at async #p2_tier1_boundary_50000 (file:///home/claude/run4/output/project/zcl_soms_week4.clas.testclasses.mjs:98:5)
+    at async run (file:///home/claude/run4/output/index.mjs:59:11) {
+  me: ABAPObject {
+    value: [Circular *1],
+    qualifiedName: undefined,
+    RTTIName: undefined
+  },
+  INTERNAL_ID: 9,
+  CONSTRUCTING: undefined,
+  FRIENDS_ACCESS_INSTANCE: <ref *2> { SUPER: [Circular *2] },
+  previous: ABAPObject {
+    value: undefined,
+    qualifiedName: 'CX_ROOT',
+    RTTIName: '\\CLASS=CX_ROOT'
+  },
+  textid: Character {
+    value: '                                ',
+    constant: false,
+    numeric: undefined,
+    length: 32,
+    extra: undefined
+  },
+  kernel_errid: Character {
+    value: '                              ',
+    constant: false,
+    numeric: undefined,
+    length: 30,
+    extra: { qualifiedName: 'CHAR30', ddicName: 'CHAR30', description: '' }
+  },
+  get_longtext: [AsyncFunction: if_message$get_longtext],
+  get_text: [AsyncFunction: if_message$get_text],
+  actual: String {
+    value: '58000.00',
+    qualifiedName: 'STRING',
+    description: undefined,
+    enumValues: undefined
+  },
+  expected: String {
+    value: '57820.00',
+    qualifiedName: 'STRING',
+    description: undefined,
+    enumValues: undefined
+  },
+  msg: String {
+    value: 'Net at 50,000',
+    qualifiedName: 'STRING',
+    description: undefined,
+    enumValues: undefined
+  },
+  EXTRA_CX: {
+    INTERNAL_FILENAME: 'cl_abap_unit_assert.clas.abap',
+    INTERNAL_LINE: 506
+  }
+}
+ZCL_SOMS_WEEK4: running ltcl_week4->p3_tier2_boundary_100000
+ZCL_SOMS_WEEK4: running ltcl_week4->p3_tier2_boundary_100000, FAILED
+<ref *1> kernel_cx_assert [Error]
+    at cl_abap_unit_assert.assert_equals (file:///home/claude/run4/output/open-abap-core/cl_abap_unit_assert.clas.mjs:460:31)
+    at async #p3_tier2_boundary_100000 (file:///home/claude/run4/output/project/zcl_soms_week4.clas.testclasses.mjs:104:5)
+    at async run (file:///home/claude/run4/output/index.mjs:59:11) {
+  me: ABAPObject {
+    value: [Circular *1],
+    qualifiedName: undefined,
+    RTTIName: undefined
+  },
+  INTERNAL_ID: 15,
+  CONSTRUCTING: undefined,
+  FRIENDS_ACCESS_INSTANCE: <ref *2> { SUPER: [Circular *2] },
+  previous: ABAPObject {
+    value: undefined,
+    qualifiedName: 'CX_ROOT',
+    RTTIName: '\\CLASS=CX_ROOT'
+  },
+  textid: Character {
+    value: '                                ',
+    constant: false,
+    numeric: undefined,
+    length: 32,
+    extra: undefined
+  },
+  kernel_errid: Character {
+    value: '                              ',
+    constant: false,
+    numeric: undefined,
+    length: 30,
+    extra: { qualifiedName: 'CHAR30', ddicName: 'CHAR30', description: '' }
+  },
+  get_longtext: [AsyncFunction: if_message$get_longtext],
+  get_text: [AsyncFunction: if_message$get_text],
+  actual: String {
+    value: '113000.00',
+    qualifiedName: 'STRING',
+    description: undefined,
+    enumValues: undefined
+  },
+  expected: String {
+    value: '112100.00',
+    qualifiedName: 'STRING',
+    description: undefined,
+    enumValues: undefined
+  },
+  msg: String {
+    value: 'Net at 100,000',
+    qualifiedName: 'STRING',
+    description: undefined,
+    enumValues: undefined
+  },
+  EXTRA_CX: {
+    INTERNAL_FILENAME: 'cl_abap_unit_assert.clas.abap',
+    INTERNAL_LINE: 506
+  }
+}
+ZCL_SOMS_WEEK4: running ltcl_week4->p4_tax_after_discount
+ZCL_SOMS_WEEK4: running ltcl_week4->p4_tax_after_discount, FAILED
+<ref *1> kernel_cx_assert [Error]
+    at cl_abap_unit_assert.assert_equals (file:///home/claude/run4/output/open-abap-core/cl_abap_unit_assert.clas.mjs:460:31)
+    at async #p4_tax_after_discount (file:///home/claude/run4/output/project/zcl_soms_week4.clas.testclasses.mjs:109:5)
+    at async run (file:///home/claude/run4/output/index.mjs:59:11) {
+  me: ABAPObject {
+    value: [Circular *1],
+    qualifiedName: undefined,
+    RTTIName: undefined
+  },
+  INTERNAL_ID: 21,
+  CONSTRUCTING: undefined,
+  FRIENDS_ACCESS_INSTANCE: <ref *2> { SUPER: [Circular *2] },
+  previous: ABAPObject {
+    value: undefined,
+    qualifiedName: 'CX_ROOT',
+    RTTIName: '\\CLASS=CX_ROOT'
+  },
+  textid: Character {
+    value: '                                ',
+    constant: false,
+    numeric: undefined,
+    length: 32,
+    extra: undefined
+  },
+  kernel_errid: Character {
+    value: '                              ',
+    constant: false,
+    numeric: undefined,
+    length: 30,
+    extra: { qualifiedName: 'CHAR30', ddicName: 'CHAR30', description: '' }
+  },
+  get_longtext: [AsyncFunction: if_message$get_longtext],
+  get_text: [AsyncFunction: if_message$get_text],
+  actual: String {
+    value: '23040.00',
+    qualifiedName: 'STRING',
+    description: undefined,
+    enumValues: undefined
+  },
+  expected: String {
+    value: '21888.00',
+    qualifiedName: 'STRING',
+    description: undefined,
+    enumValues: undefined
+  },
+  msg: String {
+    value: 'Tax must be 18 percent of the discounted amount',
+    qualifiedName: 'STRING',
+    description: undefined,
+    enumValues: undefined
+  },
+  EXTRA_CX: {
+    INTERNAL_FILENAME: 'cl_abap_unit_assert.clas.abap',
+    INTERNAL_LINE: 506
+  }
+}
+ZCL_SOMS_WEEK4: running ltcl_week4->p5_decimals_kept_54000
+ZCL_SOMS_WEEK4: running ltcl_week4->p5_decimals_kept_54000, FAILED
+<ref *1> kernel_cx_assert [Error]
+    at cl_abap_unit_assert.assert_equals (file:///home/claude/run4/output/open-abap-core/cl_abap_unit_assert.clas.mjs:460:31)
+    at async #p5_decimals_kept_54000 (file:///home/claude/run4/output/project/zcl_soms_week4.clas.testclasses.mjs:115:5)
+    at async run (file:///home/claude/run4/output/index.mjs:59:11) {
+  me: ABAPObject {
+    value: [Circular *1],
+    qualifiedName: undefined,
+    RTTIName: undefined
+  },
+  INTERNAL_ID: 27,
+  CONSTRUCTING: undefined,
+  FRIENDS_ACCESS_INSTANCE: <ref *2> { SUPER: [Circular *2] },
+  previous: ABAPObject {
+    value: undefined,
+    qualifiedName: 'CX_ROOT',
+    RTTIName: '\\CLASS=CX_ROOT'
+  },
+  textid: Character {
+    value: '                                ',
+    constant: false,
+    numeric: undefined,
+    length: 32,
+    extra: undefined
+  },
+  kernel_errid: Character {
+    value: '                              ',
+    constant: false,
+    numeric: undefined,
+    length: 30,
+    extra: { qualifiedName: 'CHAR30', ddicName: 'CHAR30', description: '' }
+  },
+  get_longtext: [AsyncFunction: if_message$get_longtext],
+  get_text: [AsyncFunction: if_message$get_text],
+  actual: String {
+    value: '9720.00',
+    qualifiedName: 'STRING',
+    description: undefined,
+    enumValues: undefined
+  },
+  expected: String {
+    value: '9525.60',
+    qualifiedName: 'STRING',
+    description: undefined,
+    enumValues: undefined
+  },
+  msg: String {
+    value: 'Tax must keep 2 decimals',
+    qualifiedName: 'STRING',
+    description: undefined,
+    enumValues: undefined
+  },
+  EXTRA_CX: {
+    INTERNAL_FILENAME: 'cl_abap_unit_assert.clas.abap',
+    INTERNAL_LINE: 506
+  }
+}
+ZCL_SOMS_WEEK4: running ltcl_week4->p6_negative_amount
+ZCL_SOMS_WEEK4: running ltcl_week4->i1_order_due_on_run_date
+ZCL_SOMS_WEEK4: running ltcl_week4->i1_order_due_on_run_date, FAILED
+<ref *1> kernel_cx_assert [Error]
+    at cl_abap_unit_assert.assert_equals (file:///home/claude/run4/output/open-abap-core/cl_abap_unit_assert.clas.mjs:448:33)
+    at async #i1_order_due_on_run_date (file:///home/claude/run4/output/project/zcl_soms_week4.clas.testclasses.mjs:135:5)
+    at async run (file:///home/claude/run4/output/index.mjs:59:11) {
+  me: ABAPObject {
+    value: [Circular *1],
+    qualifiedName: undefined,
+    RTTIName: undefined
+  },
+  INTERNAL_ID: 40,
+  CONSTRUCTING: undefined,
+  FRIENDS_ACCESS_INSTANCE: <ref *2> { SUPER: [Circular *2] },
+  previous: ABAPObject {
+    value: undefined,
+    qualifiedName: 'CX_ROOT',
+    RTTIName: '\\CLASS=CX_ROOT'
+  },
+  textid: Character {
+    value: '                                ',
+    constant: false,
+    numeric: undefined,
+    length: 32,
+    extra: undefined
+  },
+  kernel_errid: Character {
+    value: '                              ',
+    constant: false,
+    numeric: undefined,
+    length: 30,
+    extra: { qualifiedName: 'CHAR30', ddicName: 'CHAR30', description: '' }
+  },
+  get_longtext: [AsyncFunction: if_message$get_longtext],
+  get_text: [AsyncFunction: if_message$get_text],
+  actual: String {
+    value: '0000000000',
+    qualifiedName: 'STRING',
+    description: undefined,
+    enumValues: undefined
+  },
+  expected: String {
+    value: '9000000001',
+    qualifiedName: 'STRING',
+    description: undefined,
+    enumValues: undefined
+  },
+  msg: String {
+    value: 'An order due exactly on the run date must be billed',
+    qualifiedName: 'STRING',
+    description: undefined,
+    enumValues: undefined
+  },
+  EXTRA_CX: {
+    INTERNAL_FILENAME: 'cl_abap_unit_assert.clas.abap',
+    INTERNAL_LINE: 492
+  }
+}
+ZCL_SOMS_WEEK4: running ltcl_week4->i2_second_run_no_repeat
+ZCL_SOMS_WEEK4: running ltcl_week4->i2_second_run_no_repeat, FAILED
+<ref *1> kernel_cx_assert [Error]
+    at cl_abap_unit_assert.assert_equals (file:///home/claude/run4/output/open-abap-core/cl_abap_unit_assert.clas.mjs:460:31)
+    at async #i2_second_run_no_repeat (file:///home/claude/run4/output/project/zcl_soms_week4.clas.testclasses.mjs:146:5)
+    at async run (file:///home/claude/run4/output/index.mjs:59:11) {
+  me: ABAPObject {
+    value: [Circular *1],
+    qualifiedName: undefined,
+    RTTIName: undefined
+  },
+  INTERNAL_ID: 57,
+  CONSTRUCTING: undefined,
+  FRIENDS_ACCESS_INSTANCE: <ref *2> { SUPER: [Circular *2] },
+  previous: ABAPObject {
+    value: undefined,
+    qualifiedName: 'CX_ROOT',
+    RTTIName: '\\CLASS=CX_ROOT'
+  },
+  textid: Character {
+    value: '                                ',
+    constant: false,
+    numeric: undefined,
+    length: 32,
+    extra: undefined
+  },
+  kernel_errid: Character {
+    value: '                              ',
+    constant: false,
+    numeric: undefined,
+    length: 30,
+    extra: { qualifiedName: 'CHAR30', ddicName: 'CHAR30', description: '' }
+  },
+  get_longtext: [AsyncFunction: if_message$get_longtext],
+  get_text: [AsyncFunction: if_message$get_text],
+  actual: String {
+    value: '2',
+    qualifiedName: 'STRING',
+    description: undefined,
+    enumValues: undefined
+  },
+  expected: String {
+    value: '1',
+    qualifiedName: 'STRING',
+    description: undefined,
+    enumValues: undefined
+  },
+  msg: String {
+    value: 'Second run must only report nothing to bill',
+    qualifiedName: 'STRING',
+    description: undefined,
+    enumValues: undefined
+  },
+  EXTRA_CX: {
+    INTERNAL_FILENAME: 'cl_abap_unit_assert.clas.abap',
+    INTERNAL_LINE: 506
+  }
+}
+ZCL_SOMS_WEEK4: running ltcl_week4->i3_bad_order_isolated
+ZCL_SOMS_WEEK4: running ltcl_week4->i3_bad_order_isolated, FAILED
+<ref *1> kernel_cx_assert [Error]
+    at cl_abap_unit_assert.assert_equals (file:///home/claude/run4/output/open-abap-core/cl_abap_unit_assert.clas.mjs:460:31)
+    at async #i3_bad_order_isolated (file:///home/claude/run4/output/project/zcl_soms_week4.clas.testclasses.mjs:159:5)
+    at async run (file:///home/claude/run4/output/index.mjs:59:11) {
+  me: ABAPObject {
+    value: [Circular *1],
+    qualifiedName: undefined,
+    RTTIName: undefined
+  },
+  INTERNAL_ID: 68,
+  CONSTRUCTING: undefined,
+  FRIENDS_ACCESS_INSTANCE: <ref *2> { SUPER: [Circular *2] },
+  previous: ABAPObject {
+    value: undefined,
+    qualifiedName: 'CX_ROOT',
+    RTTIName: '\\CLASS=CX_ROOT'
+  },
+  textid: Character {
+    value: '                                ',
+    constant: false,
+    numeric: undefined,
+    length: 32,
+    extra: undefined
+  },
+  kernel_errid: Character {
+    value: '                              ',
+    constant: false,
+    numeric: undefined,
+    length: 30,
+    extra: { qualifiedName: 'CHAR30', ddicName: 'CHAR30', description: '' }
+  },
+  get_longtext: [AsyncFunction: if_message$get_longtext],
+  get_text: [AsyncFunction: if_message$get_text],
+  actual: String {
+    value: '1',
+    qualifiedName: 'STRING',
+    description: undefined,
+    enumValues: undefined
+  },
+  expected: String {
+    value: '2',
+    qualifiedName: 'STRING',
+    description: undefined,
+    enumValues: undefined
+  },
+  msg: String {
+    value: 'Both orders must appear in the log',
+    qualifiedName: 'STRING',
+    description: undefined,
+    enumValues: undefined
+  },
+  EXTRA_CX: {
+    INTERNAL_FILENAME: 'cl_abap_unit_assert.clas.abap',
+    INTERNAL_LINE: 506
+  }
+}
+ZCL_SOMS_WEEK4: running ltcl_week4->i4_invoice_numbers_unique
+ZCL_SOMS_WEEK4: running ltcl_week4->i4_invoice_numbers_unique, FAILED
+<ref *1> kernel_cx_assert [Error]
+    at cl_abap_unit_assert.assert_equals (file:///home/claude/run4/output/open-abap-core/cl_abap_unit_assert.clas.mjs:460:31)
+    at async #i4_invoice_numbers_unique (file:///home/claude/run4/output/project/zcl_soms_week4.clas.testclasses.mjs:166:5)
+    at async run (file:///home/claude/run4/output/index.mjs:59:11) {
+  me: ABAPObject {
+    value: [Circular *1],
+    qualifiedName: undefined,
+    RTTIName: undefined
+  },
+  INTERNAL_ID: 80,
+  CONSTRUCTING: undefined,
+  FRIENDS_ACCESS_INSTANCE: <ref *2> { SUPER: [Circular *2] },
+  previous: ABAPObject {
+    value: undefined,
+    qualifiedName: 'CX_ROOT',
+    RTTIName: '\\CLASS=CX_ROOT'
+  },
+  textid: Character {
+    value: '                                ',
+    constant: false,
+    numeric: undefined,
+    length: 32,
+    extra: undefined
+  },
+  kernel_errid: Character {
+    value: '                              ',
+    constant: false,
+    numeric: undefined,
+    length: 30,
+    extra: { qualifiedName: 'CHAR30', ddicName: 'CHAR30', description: '' }
+  },
+  get_longtext: [AsyncFunction: if_message$get_longtext],
+  get_text: [AsyncFunction: if_message$get_text],
+  actual: String {
+    value: '2',
+    qualifiedName: 'STRING',
+    description: undefined,
+    enumValues: undefined
+  },
+  expected: String {
+    value: '3',
+    qualifiedName: 'STRING',
+    description: undefined,
+    enumValues: undefined
+  },
+  msg: String {
+    value: 'Three log lines',
+    qualifiedName: 'STRING',
+    description: undefined,
+    enumValues: undefined
+  },
+  EXTRA_CX: {
+    INTERNAL_FILENAME: 'cl_abap_unit_assert.clas.abap',
+    INTERNAL_LINE: 506
+  }
+}
+ZCL_SOMS_WEEK4: running ltcl_week4->i5_full_flow_amounts
+ZCL_SOMS_WEEK4: running ltcl_week4->i5_full_flow_amounts, FAILED
+<ref *1> kernel_cx_assert [Error]
+    at cl_abap_unit_assert.assert_equals (file:///home/claude/run4/output/open-abap-core/cl_abap_unit_assert.clas.mjs:460:31)
+    at async #i5_full_flow_amounts (file:///home/claude/run4/output/project/zcl_soms_week4.clas.testclasses.mjs:177:5)
+    at async run (file:///home/claude/run4/output/index.mjs:59:11) {
+  me: ABAPObject {
+    value: [Circular *1],
+    qualifiedName: undefined,
+    RTTIName: undefined
+  },
+  INTERNAL_ID: 92,
+  CONSTRUCTING: undefined,
+  FRIENDS_ACCESS_INSTANCE: <ref *2> { SUPER: [Circular *2] },
+  previous: ABAPObject {
+    value: undefined,
+    qualifiedName: 'CX_ROOT',
+    RTTIName: '\\CLASS=CX_ROOT'
+  },
+  textid: Character {
+    value: '                                ',
+    constant: false,
+    numeric: undefined,
+    length: 32,
+    extra: undefined
+  },
+  kernel_errid: Character {
+    value: '                              ',
+    constant: false,
+    numeric: undefined,
+    length: 30,
+    extra: { qualifiedName: 'CHAR30', ddicName: 'CHAR30', description: '' }
+  },
+  get_longtext: [AsyncFunction: if_message$get_longtext],
+  get_text: [AsyncFunction: if_message$get_text],
+  actual: String {
+    value: '1',
+    qualifiedName: 'STRING',
+    description: undefined,
+    enumValues: undefined
+  },
+  expected: String {
+    value: '3',
+    qualifiedName: 'STRING',
+    description: undefined,
+    enumValues: undefined
+  },
+  msg: String {
+    value: 'Three invoices',
+    qualifiedName: 'STRING',
+    description: undefined,
+    enumValues: undefined
+  },
+  EXTRA_CX: {
+    INTERNAL_FILENAME: 'cl_abap_unit_assert.clas.abap',
+    INTERNAL_LINE: 506
+  }
+}
+9 failed, 11 run
